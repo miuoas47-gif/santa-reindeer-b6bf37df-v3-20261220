@@ -2,7 +2,7 @@
 """One wordless picture: the reindeer asleep in the sleigh, Santa pulling it.
 
 Pure standard library. Renders a deterministic 1600x1200 PNG to
-$MAKEFUN_OUTPUT_DIR/image.png (falling back to ./output/image.png).
+$MAKEFUN_OUTPUT_DIR/entry.png (falling back to ./output/entry.png).
 """
 import math
 import os
@@ -509,7 +509,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     cv = Canvas(W, H)
     draw(cv)
-    cv.save_png(os.path.join(out_dir, "image.png"))
+    cv.save_png(os.path.join(out_dir, "entry.png"))
 
 
 if __name__ == "__main__":
